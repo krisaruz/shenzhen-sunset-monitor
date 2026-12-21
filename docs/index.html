@@ -323,7 +323,7 @@
         // Locations: sectors + markers
         (mapData.locations || []).forEach((loc, i) => {
             const aligned = az != null && isAligned(az, loc.facing_min, loc.facing_max);
-            const sector = createSectorPath(project, unitsPerKm, loc.lat, loc.lon, loc.facing_min, loc.facing_max, 2.5);
+            const sector = createSectorPath(project, unitsPerKm, loc.lat, loc.lon, loc.facing_min, loc.facing_max, 5);
             svg += `<path d="${sector}" fill="${aligned ? '#f97316' : '#6b7280'}" fill-opacity="${aligned ? 0.28 : 0.12}" stroke="${aligned ? '#fb923c' : '#9ca3af'}" stroke-opacity="${aligned ? 0.8 : 0.3}" stroke-width="1" />`;
             const [x, y] = project(loc.lon, loc.lat);
             svg += `<g class="map-marker" data-idx="${i}">
