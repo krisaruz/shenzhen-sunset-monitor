@@ -7,10 +7,10 @@
   "sunset": {
     "azimuth": 244.6,
     "time": "17:42",
-    "quality_value": 0.212,
-    "quality_label": "小烧到中烧",
-    "aod_value": 0.207,
-    "aod_label": "还不错",
+    "quality_value": 0.176,
+    "quality_label": "小烧",
+    "aod_value": 0.31,
+    "aod_label": "一般",
     "image_url": ""
   },
   "locations": [
