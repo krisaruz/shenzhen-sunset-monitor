@@ -7,10 +7,10 @@
   "sunset": {
     "azimuth": 244.7,
     "time": "17:43",
-    "quality_value": 0.795,
-    "quality_label": "中烧到大烧",
-    "aod_value": 0.22,
-    "aod_label": "还不错",
+    "quality_value": 0.053,
+    "quality_label": "小烧",
+    "aod_value": 0.183,
+    "aod_label": "水晶",
     "image_url": ""
   },
   "locations": [
