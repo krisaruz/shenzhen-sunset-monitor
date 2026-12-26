@@ -3,14 +3,14 @@
     "lat": 22.5431,
     "lon": 114.0579
   },
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sunset": {
     "azimuth": 244.7,
     "time": "17:44",
-    "quality_value": 0.148,
-    "quality_label": "小烧",
-    "aod_value": 0.32,
-    "aod_label": "一般",
+    "quality_value": 0.0,
+    "quality_label": "不烧",
+    "aod_value": 0.21,
+    "aod_label": "还不错",
     "image_url": ""
   },
   "locations": [
@@ -68,104 +68,104 @@
   ],
   "sun_path": [
     {
-      "lat": 22.531544,
-      "lon": 114.084353,
+      "lat": 22.531561,
+      "lon": 114.084362,
       "azimuth": 115.3,
       "altitude": -0.3,
       "time": "07:04",
       "color": "#ffd700"
     },
     {
-      "lat": 22.530268,
-      "lon": 114.083654,
+      "lat": 22.530285,
+      "lon": 114.083664,
       "azimuth": 118.3,
       "altitude": 5.9,
       "time": "07:34",
       "color": "#ffd000"
     },
     {
-      "lat": 22.528871,
-      "lon": 114.082779,
-      "azimuth": 121.8,
+      "lat": 22.528887,
+      "lon": 114.08279,
+      "azimuth": 121.7,
       "altitude": 11.9,
       "time": "08:04",
       "color": "#ffc900"
     },
     {
-      "lat": 22.527344,
-      "lon": 114.081676,
-      "azimuth": 125.7,
+      "lat": 22.52736,
+      "lon": 114.081688,
+      "azimuth": 125.6,
       "altitude": 17.7,
       "time": "08:34",
       "color": "#ffc200"
     },
     {
-      "lat": 22.525684,
-      "lon": 114.080277,
+      "lat": 22.525699,
+      "lon": 114.080291,
       "azimuth": 130.1,
       "altitude": 23.1,
       "time": "09:04",
       "color": "#ffbb00"
     },
     {
-      "lat": 22.523903,
-      "lon": 114.078498,
-      "azimuth": 135.3,
+      "lat": 22.523917,
+      "lon": 114.078514,
+      "azimuth": 135.2,
       "altitude": 28.2,
       "time": "09:34",
       "color": "#ffb400"
     },
     {
-      "lat": 22.522041,
-      "lon": 114.076242,
-      "azimuth": 141.2,
-      "altitude": 32.8,
+      "lat": 22.522054,
+      "lon": 114.076259,
+      "azimuth": 141.1,
+      "altitude": 32.9,
       "time": "10:04",
       "color": "#ffad00"
     },
     {
-      "lat": 22.52018,
-      "lon": 114.073407,
+      "lat": 22.52019,
+      "lon": 114.073425,
       "azimuth": 148.0,
       "altitude": 36.9,
       "time": "10:34",
       "color": "#ffa600"
     },
     {
-      "lat": 22.518459,
-      "lon": 114.069923,
+      "lat": 22.518467,
+      "lon": 114.069941,
       "azimuth": 155.7,
-      "altitude": 40.1,
+      "altitude": 40.2,
       "time": "11:04",
       "color": "#ff9f00"
     },
     {
-      "lat": 22.517075,
-      "lon": 114.065794,
-      "azimuth": 164.4,
+      "lat": 22.517079,
+      "lon": 114.065811,
+      "azimuth": 164.3,
       "altitude": 42.5,
       "time": "11:34",
       "color": "#ff9800"
     },
     {
-      "lat": 22.516241,
-      "lon": 114.061154,
+      "lat": 22.516242,
+      "lon": 114.061169,
       "azimuth": 173.6,
-      "altitude": 43.8,
+      "altitude": 43.9,
       "time": "12:04",
       "color": "#ff9100"
     },
     {
       "lat": 22.516114,
-      "lon": 114.056281,
+      "lon": 114.056291,
       "azimuth": 183.2,
-      "altitude": 44.0,
+      "altitude": 44.1,
       "time": "12:34",
       "color": "#ff8b00"
     },
     {
-      "lat": 22.516722,
-      "lon": 114.051525,
+      "lat": 22.516721,
+      "lon": 114.051531,
       "azimuth": 192.6,
       "altitude": 43.1,
       "time": "13:04",
@@ -173,73 +173,73 @@
     },
     {
       "lat": 22.517944,
-      "lon": 114.047201,
+      "lon": 114.047202,
       "azimuth": 201.4,
-      "altitude": 41.0,
+      "altitude": 41.1,
       "time": "13:34",
       "color": "#ff7d00"
     },
     {
-      "lat": 22.519576,
-      "lon": 114.043493,
+      "lat": 22.519577,
+      "lon": 114.04349,
       "azimuth": 209.5,
       "altitude": 38.1,
       "time": "14:04",
       "color": "#ff7600"
     },
     {
-      "lat": 22.521408,
-      "lon": 114.040444,
+      "lat": 22.521412,
+      "lon": 114.040439,
       "azimuth": 216.6,
       "altitude": 34.3,
       "time": "14:34",
       "color": "#ff6f00"
     },
     {
-      "lat": 22.523283,
-      "lon": 114.038002,
-      "azimuth": 222.8,
+      "lat": 22.523288,
+      "lon": 114.037996,
+      "azimuth": 222.9,
       "altitude": 29.9,
       "time": "15:04",
       "color": "#ff6800"
     },
     {
-      "lat": 22.525098,
-      "lon": 114.036073,
-      "azimuth": 228.2,
+      "lat": 22.525105,
+      "lon": 114.036067,
+      "azimuth": 228.3,
       "altitude": 24.9,
       "time": "15:34",
       "color": "#ff6100"
     },
     {
-      "lat": 22.526802,
-      "lon": 114.034556,
+      "lat": 22.52681,
+      "lon": 114.034549,
       "azimuth": 232.9,
       "altitude": 19.6,
       "time": "16:04",
       "color": "#ff5a00"
     },
     {
-      "lat": 22.528375,
-      "lon": 114.033362,
+      "lat": 22.528385,
+      "lon": 114.033355,
       "azimuth": 237.0,
       "altitude": 13.9,
       "time": "16:34",
       "color": "#ff5300"
     },
     {
-      "lat": 22.529816,
-      "lon": 114.032416,
+      "lat": 22.529827,
+      "lon": 114.032409,
       "azimuth": 240.6,
       "altitude": 8.0,
       "time": "17:04",
       "color": "#ff4c00"
     },
     {
-      "lat": 22.531132,
-      "lon": 114.031663,
+      "lat": 22.531144,
+      "lon": 114.031656,
       "azimuth": 243.7,
-      "altitude": 1.8,
+      "altitude": 1.9,
       "time": "17:34",
       "color": "#ff4600"
     }
