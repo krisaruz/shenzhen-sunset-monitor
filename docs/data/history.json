@@ -8,12 +8,12 @@
     "quality_value": 0.0,
     "quality_label": "不烧",
     "quality_raw": "0.000（不烧）",
-    "aod_value": 0.34,
-    "aod_label": "一般",
-    "aod_raw": "0.340（一般）",
+    "aod_value": 0.247,
+    "aod_label": "还不错",
+    "aod_raw": "0.247（还不错）",
     "image_url": "",
     "sunset_azimuth": 244.9,
-    "fetch_time": "2026-12-28T04:32:32.771466+08:00",
+    "fetch_time": "2026-12-28T08:53:44.966851+08:00",
     "notified": false
   },
   {
@@ -42,12 +42,12 @@
     "quality_value": 0.001,
     "quality_label": "不烧",
     "quality_raw": "0.001（不烧）",
-    "aod_value": 0.36,
+    "aod_value": 0.343,
     "aod_label": "一般",
-    "aod_raw": "0.360（一般）",
+    "aod_raw": "0.343（一般）",
     "image_url": "",
     "sunset_azimuth": 244.8,
-    "fetch_time": "2026-12-28T04:32:32.156407+08:00",
+    "fetch_time": "2026-12-28T08:53:44.289834+08:00",
     "notified": false
   },
   {
