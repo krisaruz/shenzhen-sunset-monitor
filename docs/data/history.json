@@ -1,6 +1,23 @@
 [
   {
     "city": "深圳",
+    "event_date": "2026-12-31",
+    "event_time": "17:47",
+    "event_type": "set_2",
+    "model": "OpenMeteo",
+    "quality_value": 0.042,
+    "quality_label": "微烧",
+    "quality_raw": "0.042（微烧）",
+    "aod_value": 0.51,
+    "aod_label": "小污",
+    "aod_raw": "0.510（小污）",
+    "image_url": "",
+    "sunset_azimuth": 245.0,
+    "fetch_time": "2026-12-30T02:42:47.160207+08:00",
+    "notified": false
+  },
+  {
+    "city": "深圳",
     "event_date": "2026-12-30",
     "event_time": "17:46",
     "event_type": "set_2",
@@ -14,6 +31,23 @@
     "image_url": "",
     "sunset_azimuth": 244.9,
     "fetch_time": "2026-12-29T18:44:12.586483+08:00",
+    "notified": false
+  },
+  {
+    "city": "深圳",
+    "event_date": "2026-12-30",
+    "event_time": "17:46",
+    "event_type": "set_1",
+    "model": "OpenMeteo",
+    "quality_value": 0.0,
+    "quality_label": "不烧",
+    "quality_raw": "0.000（不烧）",
+    "aod_value": 0.257,
+    "aod_label": "还不错",
+    "aod_raw": "0.257（还不错）",
+    "image_url": "",
+    "sunset_azimuth": 244.9,
+    "fetch_time": "2026-12-30T02:42:46.564953+08:00",
     "notified": false
   },
   {
