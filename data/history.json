@@ -13,7 +13,7 @@
     "aod_raw": "0.300（一般）",
     "image_url": "",
     "sunset_azimuth": 245.3,
-    "fetch_time": "2027-01-02T06:39:09.799229+08:00",
+    "fetch_time": "2027-01-02T11:18:22.832334+08:00",
     "notified": false
   },
   {
@@ -39,15 +39,15 @@
     "event_time": "17:48",
     "event_type": "set_1",
     "model": "OpenMeteo",
-    "quality_value": 0.588,
-    "quality_label": "中等烧",
-    "quality_raw": "0.588（中等烧）",
+    "quality_value": 0.213,
+    "quality_label": "小烧到中烧",
+    "quality_raw": "0.213（小烧到中烧）",
     "aod_value": 0.323,
     "aod_label": "一般",
     "aod_raw": "0.323（一般）",
     "image_url": "",
     "sunset_azimuth": 245.2,
-    "fetch_time": "2027-01-02T06:39:09.186840+08:00",
+    "fetch_time": "2027-01-02T11:18:22.342608+08:00",
     "notified": false
   },
   {
